@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPS Personal - O Sistema Completo de Organização no Notion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .pulse-slow {
+            animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(6, 182, 212, 0.2);
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .float {
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-white">
+    
+    <!-- Hero Section -->
+    <section class="gradient-bg min-h-screen flex items-center justify-center px-4 py-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-cyan-500 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-blue-500 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <div>
+                <div class="inline-block bg-cyan-500/10 border border-cyan-500/30 rounded-full px-4 py-2 mb-6">
+                    <span class="text-cyan-400 text-sm font-semibold">✨ Acesso imediato + 7 dias de garantia</span>
+                </div>
+                
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                    Pare de usar <span class="gradient-text">10 apps diferentes</span>
+                </h1>
+                
+                <p class="text-xl text-slate-300 mb-8 leading-relaxed">
+                    Organize <strong>toda sua vida</strong> em um único lugar: finanças, metas, tarefas, estudos, viagens e sonhos. Tudo no Notion.
+                </p>
+                
+                <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-6 mb-8">
+                    <p class="text-slate-300 mb-4">🎯 <strong>O problema real:</strong></p>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Você compra cursos, baixa apps, tenta métodos... mas nada funciona porque falta o mais importante: <strong class="text-cyan-400">FOCO + ORGANIZAÇÃO + PROGRESSO.</strong>
+                    </p>
+                </div>
+                
+                <div class="space-y-4 mb-8">
+                    <div class="flex items-center gap-3">
+                        <div class="w-6 h-6 rounded-full bg-green-500 flex items-center justify-center flex-shrink-0">
+                            <span class="text-xs">✓</span>
+                        </div>
+                        <span class="text-slate-300">8 módulos completos prontos para usar</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-6 h-6 rounded-full bg-green-500 flex items-center justify-center flex-shrink-0">
+                            <span class="text-xs">✓</span>
+                        </div>
+                        <span class="text-slate-300">Configure em menos de 15 minutos</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-6 h-6 rounded-full bg-green-500 flex items-center justify-center flex-shrink-0">
+                            <span class="text-xs">✓</span>
+                        </div>
+                        <span class="text-slate-300">Atualizações gratuitas para sempre</span>
+                    </div>
+                </div>
+                
+                <a href="https://pay.kiwify.com.br/hKiB3pv" class="inline-block w-full md:w-auto bg-gradient-to-r from-cyan-500 to-blue-500 text-white font-bold text-lg px-8 py-4 rounded-xl hover:shadow-2xl hover:shadow-cyan-500/50 transition-all transform hover:scale-105">
+                    🚀 QUERO ORGANIZAR MINHA VIDA POR R$ 29,90
+                </a>
+                
+                <p class="text-slate-400 text-sm mt-4">💳 Acesso imediato após pagamento • Garantia de 7 dias</p>
+            </div>
+            
+            <div class="relative float">
+                <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&h=600&fit=crop" alt="Dashboard Notion" class="rounded-2xl shadow-2xl border border-slate-700">
+                <div class="absolute -bottom-6 -left-6 bg-slate-800 border border-slate-700 rounded-xl p-4 shadow-xl">
+                    <p class="text-cyan-400 font-bold text-2xl">R$ 29,90</p>
+                    <p class="text-slate-400 text-sm">Pagamento único</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="py-20 px-4 bg-slate-800/50">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                Por que você <span class="gradient-text">ainda não alcançou</span> seus objetivos?
+            </h2>
+            <p class="text-xl text-slate-300 mb-12">
+                Não é falta de conhecimento. É falta de um <strong>SISTEMA</strong>.
+            </p>
+            
+            <div class="grid md:grid-cols-3 gap-6 mb-12">
+                <div class="bg-slate-900 border border-red-500/30 rounded-xl p-6">
+                    <div class="text-4xl mb-4">❌</div>
+                    <h3 class="font-bold text-xl mb-3 text-red-400">Sem Foco</h3>
+                    <p class="text-slate-400">Energia desperdiçada em coisas que não importam</p>
+                </div>
+                
+                <div class="bg-slate-900 border border-red-500/30 rounded-xl p-6">
+                    <div class="text-4xl mb-4">❌</div>
+                    <h3 class="font-bold text-xl mb-3 text-red-400">Desorganização</h3>
+                    <p class="text-slate-400">Informações espalhadas em vários lugares</p>
+                </div>
+                
+                <div class="bg-slate-900 border border-red-500/30 rounded-xl p-6">
+                    <div class="text-4xl mb-4">❌</div>
+                    <h3 class="font-bold text-xl mb-3 text-red-400">Sem Progresso</h3>
+                    <p class="text-slate-400">Impossível medir evolução sem dados</p>
+                </div>
+            </div>
+            
+            <div class="bg-gradient-to-r from-cyan-500/10 to-blue-500/10 border border-cyan-500/30 rounded-xl p-8">
+                <h3 class="text-2xl font-bold mb-4">💡 A Fórmula do Resultado</h3>
+                <div class="text-3xl font-bold gradient-text mb-4">
+                    FOCO + ORGANIZAÇÃO + PROGRESSO = RESULTADOS
+                </div>
+                <p class="text-slate-300 text-lg">
+                    <em>"Quem não mede, não cresce."</em> O GPS Personal te dá essas 3 coisas em um único sistema.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Included -->
+    <section class="py-20 px-4 gradient-bg">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-6">
+                O que você recebe <span class="gradient-text">hoje</span>
+            </h2>
+            <p class="text-center text-slate-300 text-xl mb-16">8 módulos profissionais prontos para transformar sua rotina</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-slate-800 border border-slate-700 rounded-xl p-6 card-hover">
+                    <div class="text-4xl mb-4">✅</div>
+                    <h3 class="font-bold text-xl mb-2">Tarefas</h3>
+                    <p class="text-slate-400 text-sm">Organize suas atividades diárias com prioridades claras</p>
+                </div>
+                
+                <div class="bg-slate-800 border border-slate-700 rounded-xl p-6 card-hover">
+                    <div class="text-4xl mb-4">🎯</div>
+                    <h3 class="font-bold text-xl mb-2">Metas do Ano</h3>
+                    <p class="text-slate-400 text-sm">Defina e acompanhe seus objetivos anuais</p>
+                </div>
+                
+                <div class="bg-slate-800 border border-slate-700 rounded-xl p-6 card-hover">
+                    <div class="text-4xl mb-4">✈️</div>
+                    <h3 class="font-bold text-xl mb-2">Viagens</h3>
+                    <p class="text-slate-400 text-sm">Planeje roteiros, gastos e experiências</p>
+                </div>
+                
+                <div class="bg-slate-800 border border-slate-700 rounded-xl p-6 card-hover">
+                    <div class="text-4xl mb-4">💰</div>
+                    <h3 class="font-bold text-xl mb-2">Financeiro</h3>
+                    <p class="text-slate-400 text-sm">Controle receitas, despesas e investimentos</p>
+                </div>
+                
+                <div class="bg-slate-800 border border-slate-700 rounded-xl p-6 card-hover">
+                    <div class="text-4xl mb-4">📚</div>
+                    <h3 class="font-bold text-xl mb-2">Estudos</h3>
+                    <p class="text-slate-400 text-sm">Organize cursos, anotações e aprendizados</p>
+                </div>
+                
+                <div class="bg-slate-800 border border-slate-700 rounded-xl p-6 card-hover">
+                    <div class="text-4xl mb-4">☁️</div>
+                    <h3 class="font-bold text-xl mb-2">Mapa dos Sonhos</h3>
+                    <p class="text-slate-400 text-sm">Visualize e trabalhe nos seus grandes objetivos</p>
+                </div>
+                
+                <div class="bg-slate-800 border border-slate-700 rounded-xl p-6 card-hover">
+                    <div class="text-4xl mb-4">📖</div>
+                    <h3 class="font-bold text-xl mb-2">Leitura</h3>
+                    <p class="text-slate-400 text-sm">Registre livros lidos e insights importantes</p>
+                </div>
+                
+                <div class="bg-slate-800 border border-slate-700 rounded-xl p-6 card-hover">
+                    <div class="text-4xl mb-4">🎨</div>
+                    <h3 class="font-bold text-xl mb-2">Lista de Desejos</h3>
+                    <p class="text-slate-400 text-sm">Guarde ideias e coisas que quer conquistar</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <div class="inline-block bg-green-500/10 border border-green-500/30 rounded-xl px-6 py-4">
+                    <p class="text-green-400 font-bold text-lg">🎁 Bônus: Atualizações gratuitas para sempre</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-20 px-4 bg-slate-900">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">
+                Como funciona na <span class="gradient-text">prática</span>
+            </h2>
+            
+            <div class="space-y-8">
+                <div class="flex gap-6 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 bg-cyan-500 rounded-full flex items-center justify-center font-bold text-xl">1</div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">Faça o pagamento</h3>
+                        <p class="text-slate-400">Receba o link do template instantaneamente no seu e-mail</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-6 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 bg-cyan-500 rounded-full flex items-center justify-center font-bold text-xl">2</div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">Duplique para o seu Notion</h3>
+                        <p class="text-slate-400">Com um clique, todo o sistema fica disponível na sua conta</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-6 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 bg-cyan-500 rounded-full flex items-center justify-center font-bold text-xl">3</div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">Configure em 15 minutos</h3>
+                        <p class="text-slate-400">Personalize com suas informações e comece a usar imediatamente</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-6 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 bg-green-500 rounded-full flex items-center justify-center font-bold text-xl">✓</div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">Veja sua vida se transformar</h3>
+                        <p class="text-slate-400">Clareza mental, produtividade em alta e objetivos sendo alcançados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="py-20 px-4 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16">
+                Resultados de quem já <span class="gradient-text">organizou a vida</span>
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-slate-900 border border-slate-700 rounded-xl p-6">
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="text-yellow-400">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <p class="text-slate-300 mb-4">"Finalmente consegui ter visão de tudo que preciso fazer. Minha produtividade triplicou!"</p>
+                    <p class="text-slate-400 text-sm font-semibold">— Mariana S.</p>
+                </div>
+                
+                <div class="bg-slate-900 border border-slate-700 rounded-xl p-6">
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="text-yellow-400">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <p class="text-slate-300 mb-4">"Nunca mais perdi um prazo ou esqueci uma meta. Vale cada centavo!"</p>
+                    <p class="text-slate-400 text-sm font-semibold">— Carlos M.</p>
+                </div>
+                
+                <div class="bg-slate-900 border border-slate-700 rounded-xl p-6">
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="text-yellow-400">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <p class="text-slate-300 mb-4">"Simples, bonito e extremamente funcional. Melhor investimento que fiz este ano."</p>
+                    <p class="text-slate-400 text-sm font-semibold">— Ana P.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 px-4 gradient-bg">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16">
+                Perguntas <span class="gradient-text">frequentes</span>
+            </h2>
+            
+            <div class="space-y-6">
+                <details class="bg-slate-800 border border-slate-700 rounded-xl p-6 cursor-pointer">
+                    <summary class="font-bold text-xl mb-2">Preciso pagar mensalidade?</summary>
+                    <p class="text-slate-400 mt-4">Não! É pagamento único de R$ 29,90. Você tem acesso para sempre, incluindo todas as atualizações futuras.</p>
+                </details>
+                
+                <details class="bg-slate-800 border border-slate-700 rounded-xl p-6 cursor-pointer">
+                    <summary class="font-bold text-xl mb-2">Funciona na versão gratuita do Notion?</summary>
+                    <p class="text-slate-400 mt-4">Sim! O template funciona perfeitamente na versão gratuita do Notion. Você não precisa de plano pago.</p>
+                </details>
+                
+                <details class="bg-slate-800 border border-slate-700 rounded-xl p-6 cursor-pointer">
+                    <summary class="font-bold text-xl mb-2">É difícil de configurar?</summary>
+                    <p class="text-slate-400 mt-4">Não! Em menos de 15 minutos você duplica o template e já pode começar a usar. É super intuitivo.</p>
+                </details>
+                
+                <details class="bg-slate-800 border border-slate-700 rounded-xl p-6 cursor-pointer">
+                    <summary class="font-bold text-xl mb-2">Funciona no celular?</summary>
+                    <p class="text-slate-400 mt-4">Sim! O Notion tem app para iOS e Android. Você pode acessar seu GPS Personal de qualquer lugar.</p>
+                </details>
+                
+                <details class="bg-slate-800 border border-slate-700 rounded-xl p-6 cursor-pointer">
+                    <summary class="font-bold text-xl mb-2">E se eu não gostar?</summary>
+                    <p class="text-slate-400 mt-4">Você tem 7 dias de garantia. Se não gostar por qualquer motivo, devolvemos 100% do seu dinheiro.</p>
+                </details>
+                
+                <details class="bg-slate-800 border border-slate-700 rounded-xl p-6 cursor-pointer">
+                    <summary class="font-bold text-xl mb-2">Posso personalizar as páginas?</summary>
+                    <p class="text-slate-400 mt-4">Claro! O template é totalmente personalizável. Você pode adicionar, remover ou modificar qualquer seção.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee -->
+    <section class="py-20 px-4 bg-slate-900">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-block bg-green-500/10 border-2 border-green-500 rounded-2xl p-12">
+                <div class="text-6xl mb-6">🛡️</div>
+                <h2 class="text-3xl font-bold mb-4">Garantia Incondicional de 7 Dias</h2>
+                <p class="text-slate-300 text-lg mb-6">
+                    Use o GPS Personal por 7 dias. Se não gostar por QUALQUER motivo, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia.
+                </p>
+                <p class="text-green-400 font-bold">O risco é todo nosso. A transformação é toda sua.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-20 px-4 gradient-bg">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                Sua vida organizada está a <span class="gradient-text">um clique de distância</span>
+            </h2>
+            
+            <p class="text-xl text-slate-300 mb-8">
+                Pare de procrastinar. Comece a medir. Comece a crescer.
+            </p>
+            
+            <div class="bg-slate-800 border border-slate-700 rounded-2xl p-8 mb-8 max-w-md mx-auto">
+                <div class="mb-4">
+                    <span class="text-slate-400 line-through text-2xl">R$ 97,00</span>
+                </div>
+                <div class="text-5xl font-bold gradient-text mb-2">R$ 29,90</div>
+                <p class="text-slate-400 mb-4">Pagamento único • Acesso vitalício</p>
+                <div class="text-green-400 font-semibold mb-6">✓ 7 dias de garantia</div>
+            </div>
+            
+            <a href="https://pay.kiwify.com.br/hKiB3pv" class="inline-block bg-gradient-to-r from-cyan-500 to-blue-500 text-white font-bold text-xl px-12 py-5 rounded-xl hover:shadow-2xl hover:shadow-cyan-500/50 transition-all transform hover:scale-105 pulse-slow">
+                🚀 SIM, QUERO ORGANIZAR MINHA VIDA AGORA
+            </a>
+            
+            <p class="text-slate-400 text-sm mt-6">Acesso instantâneo após pagamento aprovado</p>
+            
+            <div class="mt-12 grid md:grid-cols-3 gap-6 text-sm">
+                <div>
+                    <div class="text-3xl mb-2">🔒</div>
+                    <p class="text-slate-300 font-semibold">Pagamento Seguro</p>
+                    <p class="text-slate-400">Criptografia SSL</p>
+                </div>
+                <div>
+                    <div class="text-3xl mb-2">⚡</div>
+                    <p class="text-slate-300 font-semibold">Acesso Imediato</p>
+                    <p class="text-slate-400">Comece em minutos</p>
+                </div>
+                <div>
+                    <div class="text-3xl mb-2">♾️</div>
+                    <p class="text-slate-300 font-semibold">Seu Para Sempre</p>
+                    <p class="text-slate-400">Sem mensalidades</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-4 bg-slate-950 text-center text-slate-400 text-sm">
+        <p>&copy; 2025 GPS Personal. Todos os direitos reservados.</p>
+        <p class="mt-2">Dúvidas? Entre em contato pelo suporte.</p>
+    </footer>
+
+</body>
+</html>
